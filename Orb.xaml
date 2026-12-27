@@ -1,0 +1,9 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Title="SudoCode · 悬浮球" Width="56" Height="56" WindowStyle="None" AllowsTransparency="True" ResizeMode="NoResize" ShowInTaskbar="False" ShowActivated="False" Topmost="True" Background="Transparent">
+<Grid Cursor="Hand" ToolTip="单击展开 SudoCode · 拖动换边">
+<Ellipse Margin="4" StrokeThickness="1.2">
+<Ellipse.Fill><RadialGradientBrush Center=".55,.6" GradientOrigin=".72,.17" RadiusX=".72" RadiusY=".83"><GradientStop Color="#388D9B" Offset="0"/><GradientStop Color="#182F4B" Offset=".49"/><GradientStop Color="#121E35" Offset=".7"/><GradientStop Color="#479DAD" Offset=".97"/></RadialGradientBrush></Ellipse.Fill>
+<Ellipse.Stroke><LinearGradientBrush StartPoint=".15,0" EndPoint=".8,1"><GradientStop Color="#FFFFFF" Offset="0"/><GradientStop Color="#569ACCF9" Offset=".6"/><GradientStop Color="#C0FFFF" Offset="1"/></LinearGradientBrush></Ellipse.Stroke>
+<Ellipse.Effect><DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity=".46"/></Ellipse.Effect></Ellipse>
+<Path Data="M11,21 C15,9 30,5 41,14" Stroke="#84FFFFFF" StrokeThickness="1.2" StrokeStartLineCap="Round"/>
+<Path Data="M18,21 L25,28 L18,35 M28,35 L38,35" Stroke="#AAFFE6" StrokeThickness="3.4" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+</Grid></Window>

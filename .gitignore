@@ -1,0 +1,13 @@
+.build/
+dist/
+*.exe
+*.dll
+*.zip
+*.bin
+*.user
+.env*
+Browser/
+test-profile/
+Glass.json
+position
+.vs/
